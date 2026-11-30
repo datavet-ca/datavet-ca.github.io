@@ -132,20 +132,31 @@ a:focus-visible {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 10.25rem 1fr;
-  gap: 2rem 2.25rem;
+  grid-template-columns: 10.25rem minmax(0, 1fr);
+  column-gap: 2.25rem;
+  row-gap: 1.25rem;
   align-items: start;
 }
 
+.hero-copy {
+  min-width: 0;
+}
+
 .portrait {
+  margin: 0;
   width: 10.25rem;
+  max-width: 100%;
+  justify-self: start;
   border: 1px solid var(--rule);
   background: var(--paper-2);
 }
 .portrait img {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
+  vertical-align: middle;
 }
 
 .kicker {
@@ -318,11 +329,20 @@ h3 {
   color: var(--muted);
 }
 
+@media (max-width: 52rem) {
+  .hero-grid {
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    column-gap: 1.5rem;
+  }
+  .portrait { width: 8.5rem; }
+}
+
 @media (max-width: 40rem) {
   .wrap { width: calc(100% - 1.75rem); }
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 1.25rem;
+    column-gap: 0;
+    row-gap: 1.25rem;
   }
   .portrait { width: 8.25rem; }
   h1 { font-size: 2rem; }
