@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sebastian Garcia — DataVet</title>
+  <meta name="description" content="Sebastian Garcia is a data analyst and Doctor of Veterinary Medicine. Data quality, reporting and automation for health, animal health and agri-food. Open to roles in Edmonton and remote across Canada.">
+  <meta name="theme-color" content="#f1ece3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="/">DataVet</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="https://github.com/datavet-ca">GitHub</a>
+      <a href="https://www.linkedin.com/in/datavet">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="hero-grid">
+        <figure class="portrait">
+          <img src="images/sebastian-garcia.jpg" width="400" height="400" alt="Portrait of Sebastian Garcia, facing the camera, in a dark jacket and light blue shirt.">
+        </figure>
+        <div>
+          <p class="kicker">Data analyst · DVM</p>
+          <h1 id="name">Sebastian Garcia</h1>
+          <p class="lede">Data quality and reporting for health, animal health and agri-food.</p>
+          <p>I am a Doctor of Veterinary Medicine who moved into data. I spent about 10 years at <strong>DANE</strong>, Colombia’s national statistics agency, in survey field coordination and data quality: sample verification, coverage controls, quality checks, and daily and weekly operational reporting. In Québec I also worked hands-on in a swine boar stud unit, so I know the biology and operations behind livestock and food-production data. Since August 2023 I have been building personal data projects.</p>
+          <p>I turn raw operational, field and lab data into clean, reliable reports and dashboards.</p>
+          <p class="cta">Open to data roles in Edmonton and remote across Canada.</p>
+          <p class="actions">
+            <a class="btn" href="https://www.linkedin.com/in/datavet">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/datavet-ca">GitHub</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="focus-heading">
+      <h2 id="focus-heading">Focus</h2>
+      <ul class="focus-list">
+        <li><strong>Data quality.</strong> Validation, completeness and consistency checks, and documentation.</li>
+        <li><strong>Reporting and BI.</strong> KPIs and dashboards that people actually use.</li>
+        <li><strong>Automation.</strong> Pipelines that pull data through APIs and OCR into reporting.</li>
+        <li><strong>Domain.</strong> Health, animal health, livestock and meat production, agriculture and agri-food.</li>
+      </ul>
+      <p class="tools">
+        <strong>Tools</strong>
+        SQL · Python (including Selenium) · R · Power BI (DAX, Power Query) · Tableau · Excel / VBA · MS Access · Make (Integromat) · Google Sheets / Forms
+      </p>
+    </section>
+
+    <section class="wrap" aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected work</h2>
+
+      <article class="project">
+        <div class="project-meta"><span class="idx">01</span></div>
+        <h3>Canada food prices tracker</h3>
+        <p class="label">Finding</p>
+        <p>In the latest 12 months (September 2025–August 2026), an equal-weight basket of 20 staples cost about 22% more than in 2021 in Canada, and 19% more in Quebec. Alberta’s basket rose 24.9% and cost $149.57 — 7.5% above the national level. Coffee and ground beef were the main outliers (coffee was up 71% in Canada). The analysis notes a January 2024 sample change, when Statistics Canada added retailers.</p>
+        <p class="label">Method</p>
+        <p>Statistics Canada table <span class="nowrap">18-10-0245-01</span> (monthly average retail prices), cleaned and checked in Python, analysed in <span class="nowrap">SQL (SQLite)</span>, and independently cross-checked in R, with a written data-quality review (series breaks, naming issues, outliers and coverage rules).</p>
+        <p class="project-links"><a href="https://github.com/datavet-ca/canada-food-prices-tracker">Repository</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-meta"><span class="idx">02</span></div>
+        <h3>Receipt-o-Matic</h3>
+        <p class="label">What it does</p>
+        <p>An automated expense-tracking and store price comparison pipeline: a receipt photo dropped into Google Drive is read by OCR, stored as structured tables, and reported in Power BI — monthly spending, fixed costs versus the grocery basket, category drivers, and price differences between stores.</p>
+        <p class="label">Method</p>
+        <p>A Make scenario sends each photo to the Taggun receipt-OCR API, cleans the response, and writes receipt and line-item rows to Google Sheets. A Power BI model (Power Query and DAX) categorises products with a keyword-priority rule. Built with <a href="https://github.com/lxvargasg">Luisa Vargas</a>. The public repository includes a Power BI template and an anonymised sample of 38 receipts, 363 line items and 133 keywords.</p>
+        <p class="project-links"><a href="https://github.com/datavet-ca/Receipt-o-Matic">Repository</a></p>
+      </article>
+
+      <p class="also">A separate project, <a href="https://github.com/datavet-ca/btc-drawdown-recovery">btc-drawdown-recovery</a>, is a method exercise: event definitions, cross-exchange quality checks, SQL aggregation and tests on public Bitcoin price data. It is not the focus of this portfolio.</p>
+    </section>
+
+    <section class="wrap" aria-labelledby="background-heading">
+      <h2 id="background-heading">Background</h2>
+      <ul class="background-list">
+        <li>Doctor of Veterinary Medicine (DVM), Universidad Nacional de Colombia, 2008. Recognised by Québec’s MIFI as equivalent to a Québec baccalauréat. I am not licensed to practise veterinary medicine in Canada; I bring the domain knowledge to data work.</li>
+        <li>Graduate specialization in Public Management (ESAP), including process automation with VBA and Python Selenium.</li>
+        <li>Google Data Analytics Professional Certificate (March 2025).</li>
+        <li>Languages: Spanish (native), English (C1), French (B1, improving).</li>
+        <li>Based in Lévis, Quebec. Open to relocating to Edmonton or working remotely in Canada.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>DataVet · Sebastian Garcia</span>
+    <span><a href="https://www.linkedin.com/in/datavet">LinkedIn</a> · <a href="https://github.com/datavet-ca">GitHub</a></span>
+  </footer>
+</body>
+</html>
